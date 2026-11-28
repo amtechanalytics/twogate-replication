@@ -1,0 +1,82 @@
+{
+  "pins": [
+    {
+      "name": "tab_echr_test",
+      "record": "NorskRegnesentral/text-anonymization-benchmark master echr_test.json (fetched 2026-11-17)",
+      "title": "Text Anonymization Benchmark (TAB), ECHR test split, 127 documents",
+      "url": "https://raw.githubusercontent.com/NorskRegnesentral/text-anonymization-benchmark/master/echr_test.json",
+      "file": "echr_test.json",
+      "size": 13103290,
+      "sha256": "cd0f0f15f84a8739654c7cf30c6be8ce27b051ef73974d39d792a0cb8c846379",
+      "format": "json",
+      "encoding": "utf-8",
+      "min_rows": 127,
+      "expected_rows": 127,
+      "columns": [
+        "annotations",
+        "doc_id",
+        "text"
+      ],
+      "unique_key": "doc_id",
+      "licence": "MIT (Pilan et al., Computational Linguistics 48(4), 2022)"
+    },
+    {
+      "name": "font_dejavu_sans",
+      "record": "https://cdn.jsdelivr.net/npm/dejavu-fonts-ttf@2.37.3/ttf/DejaVuSans.ttf",
+      "title": "DejaVu Sans 2.37",
+      "url": "https://cdn.jsdelivr.net/npm/dejavu-fonts-ttf@2.37.3/ttf/DejaVuSans.ttf",
+      "file": "DejaVuSans.ttf",
+      "size": 757076,
+      "sha256": "7da195a74c55bef988d0d48f9508bd5d849425c1770dba5d7bfc6ce9ed848954",
+      "format": "binary",
+      "min_rows": 1,
+      "columns": [],
+      "licence": "DejaVu Sans 2.37 (Bitstream Vera / public-domain changes licence)"
+    },
+    {
+      "name": "font_dejavu_serif",
+      "record": "https://cdn.jsdelivr.net/npm/dejavu-fonts-ttf@2.37.3/ttf/DejaVuSerif.ttf",
+      "title": "DejaVu Serif 2.37",
+      "url": "https://cdn.jsdelivr.net/npm/dejavu-fonts-ttf@2.37.3/ttf/DejaVuSerif.ttf",
+      "file": "DejaVuSerif.ttf",
+      "size": 380132,
+      "sha256": "42d1edeb7952f31b1f96d767ed7030b08a39e0c372b0071641518864e2bffb51",
+      "format": "binary",
+      "min_rows": 1,
+      "columns": [],
+      "licence": "DejaVu Serif 2.37 (Bitstream Vera / public-domain changes licence)"
+    },
+    {
+      "name": "font_caveat",
+      "record": "https://fonts.gstatic.com/s/caveat/v18/WnznHAc5bAfYB2QRah7pcpNvOx-pjfJ9eIWpZA.ttf",
+      "title": "Caveat regular",
+      "url": "https://fonts.gstatic.com/s/caveat/v18/WnznHAc5bAfYB2QRah7pcpNvOx-pjfJ9eIWpZA.ttf",
+      "file": "Caveat.ttf",
+      "size": 113148,
+      "sha256": "7b009cefa9b729caf29e588dc704a9ff7c7cbdced2b85e5ac02f8b27ccf3f14c",
+      "format": "binary",
+      "min_rows": 1,
+      "columns": [],
+      "licence": "Caveat regular (SIL Open Font License 1.1)"
+    },
+    {
+      "name": "vrdu",
+      "record": "04a4df7ac5cc694e51c48115c03fe428f0e240cc",
+      "title": "VRDU benchmark (Registration Forms used: 1,915 scanned FARA filings with field annotations)",
+      "url": "https://github.com/google-research-datasets/vrdu",
+      "file": "vrdu",
+      "format": "git",
+      "count_glob": "registration-form/main/pdfs/*.pdf",
+      "count_roots": [
+        "."
+      ],
+      "min_rows": 1915,
+      "expected_rows": 1915,
+      "columns": [
+        "registration-form/main/dataset.jsonl.gz",
+        "registration-form/main/meta.json"
+      ],
+      "licence": "Creative Commons licence as announced by Google Research (blog 'Advances in document understanding', 9 Aug 2023); Wang et al., VRDU, KDD 2023. Underlying filings are US DOJ FARA public records."
+    }
+  ]
+}

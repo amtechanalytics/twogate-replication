@@ -1,0 +1,14 @@
+# USD per million tokens. Verified against the vendor pricing page on as_of; one source URL per model.
+as_of: "2026-11-17"
+models:
+  claude-haiku-5-5:
+    input_per_mtok: 0.10          # prompts <= 100K tokens (every prompt in this study)
+    output_per_mtok: 0.50
+    cache_write_per_mtok: 0.125
+    cache_read_per_mtok: 0.01
+    batch_discount: 0.5
+    source: "https://platform.claude.com/docs/en/about-claude/pricing"
+compute:
+  gp3_per_gb_month: 0.08     # us-east-1 gp3 storage; https://aws.amazon.com/ebs/pricing/
+  m7i.large: {per_hour: 0.1008, source: "https://aws.amazon.com/ec2/pricing/on-demand/"}
+  m7i.2xlarge: {per_hour: 0.4032, source: "https://aws.amazon.com/ec2/pricing/on-demand/"}   # 4 x m7i.large

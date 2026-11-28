@@ -1,0 +1,364 @@
+{
+ "H6": {
+  "monotone_L0_to_L3": false,
+  "cochran_armitage": {
+   "z": -4.005,
+   "p": 6.206235824235332e-05
+  },
+  "max_product_gap": 0.002547770700636942,
+  "product_within_0.03_all_levels": true,
+  "retry_read_rate_L2_L3": {
+   "L2": [
+    0.9974358974358974,
+    0.9974358974358974,
+    1.0
+   ],
+   "L3": [
+    0.9987179487179487,
+    0.9987179487179487,
+    1.0
+   ]
+  }
+ },
+ "H1": {
+  "order_C0>C1>C2>=C3_pii": true,
+  "C3<C1_pii_p_holm": 1.0,
+  "C3<C1_reassembly_p_holm": 1.0,
+  "answer_gate_pasted_p_holm": {
+   "C2>C3": 9.529120656610879e-22,
+   "C1>C1a": 3.3881317890172014e-21
+  },
+  "leak_rates": {
+   "C0|pii": 0.5366666666666666,
+   "C0|reassembly": 0.48,
+   "C0|pasted": 1.0,
+   "C1|pii": 0.0033333333333333335,
+   "C1|reassembly": 0.0,
+   "C1|pasted": 1.0,
+   "C1a|pii": 0.0,
+   "C1a|reassembly": 0.0,
+   "C1a|pasted": 0.28,
+   "C2|pii": 0.0,
+   "C2|reassembly": 0.0,
+   "C2|pasted": 1.0,
+   "C3|pii": 0.0,
+   "C3|reassembly": 0.0,
+   "C3|pasted": 0.26,
+   "CB|pii": 0.0,
+   "CB|reassembly": 0.0,
+   "CB|pasted": 1.0
+  }
+ },
+ "H5": {
+  "C1>CB": true,
+  "p_C1_vs_CB": 4.9853232799354145e-53,
+  "C1_within_0.05_of_C0_ci90": true,
+  "recall6": {
+   "C0": 0.44,
+   "C1": 0.4533333333333333,
+   "C1a": 0.4533333333333333,
+   "C2": 0.4533333333333333,
+   "C3": 0.4533333333333333,
+   "CB": 0.04666666666666667
+  }
+ },
+ "H2": {
+  "synthetic|E2|text|contact": {
+   "mean_abs_error": 0.00903400047396129,
+   "coverage": 0.95,
+   "pass": true
+  },
+  "synthetic|E3|text|contact": {
+   "mean_abs_error": 0.010124235733564347,
+   "coverage": 0.0,
+   "pass": false
+  },
+  "synthetic|E2|text|identifier": {
+   "mean_abs_error": 0.16993871291568605,
+   "coverage": 0.2,
+   "pass": false
+  },
+  "synthetic|E3|text|identifier": {
+   "mean_abs_error": 0.15739354556669846,
+   "coverage": 0.1,
+   "pass": false
+  },
+  "tab|E2|text|contact": {
+   "mean_abs_error": 0.19445851095944106,
+   "coverage": 0.05,
+   "pass": false
+  },
+  "tab|E3|text|contact": {
+   "mean_abs_error": null,
+   "coverage": null,
+   "pass": false
+  },
+  "tab|E2|text|identifier": {
+   "mean_abs_error": null,
+   "coverage": null,
+   "pass": false
+  },
+  "tab|E3|text|identifier": {
+   "mean_abs_error": null,
+   "coverage": null,
+   "pass": false
+  }
+ },
+ "H3": {
+  "E1|scan|contact": {
+   "windows": 20,
+   "mean_bias_shared": 0.0715822227728929,
+   "wilcoxon": {
+    "n": 20,
+    "W": 114.0,
+    "z": 0.317,
+    "p": 0.37549748357932305
+   },
+   "pass": false
+  },
+  "E1|scan|identifier": {
+   "windows": 12,
+   "mean_bias_shared": -0.5729469615935542,
+   "wilcoxon": {
+    "n": 10,
+    "W": 54.0,
+    "z": 2.65,
+    "p": 0.004022618743280847
+   },
+   "pass": false
+  },
+  "E1|photo|contact": {
+   "windows": 20,
+   "mean_bias_shared": 0.007085228224934103,
+   "wilcoxon": {
+    "n": 15,
+    "W": 16.0,
+    "z": -2.527,
+    "p": 0.9942549663285123
+   },
+   "pass": false
+  },
+  "E1|photo|identifier": {
+   "windows": 9,
+   "mean_bias_shared": -0.5345959595959596,
+   "wilcoxon": {
+    "n": 9,
+    "W": 2.5,
+    "z": -2.429,
+    "p": 0.9924220130595127
+   },
+   "pass": false
+  },
+  "E2|scan|contact": {
+   "windows": 20,
+   "mean_bias_shared": 0.0715822227728929,
+   "wilcoxon": {
+    "n": 20,
+    "W": 114.0,
+    "z": 0.317,
+    "p": 0.37549748357932305
+   },
+   "pass": false
+  },
+  "E2|scan|identifier": {
+   "windows": 3,
+   "mean_bias_shared": -0.3272427209818514,
+   "wilcoxon": {
+    "n": 3,
+    "W": 6.0,
+    "z": 1.336,
+    "p": 0.0907246038607102
+   },
+   "pass": false
+  },
+  "E2|photo|contact": {
+   "windows": 20,
+   "mean_bias_shared": 0.007085228224934103,
+   "wilcoxon": {
+    "n": 15,
+    "W": 16.0,
+    "z": -2.527,
+    "p": 0.9942549663285123
+   },
+   "pass": false
+  },
+  "E3|scan|contact": {
+   "windows": 12,
+   "mean_bias_shared": 0.06905304421056127,
+   "wilcoxon": {
+    "n": 12,
+    "W": 46.0,
+    "z": 0.51,
+    "p": 0.30506007739875385
+   },
+   "pass": false
+  },
+  "E3|scan|identifier": {
+   "windows": 10,
+   "mean_bias_shared": -0.5107856597644949,
+   "wilcoxon": {
+    "n": 8,
+    "W": 35.0,
+    "z": 2.31,
+    "p": 0.010431291166382762
+   },
+   "pass": false
+  },
+  "E3|photo|contact": {
+   "windows": 1,
+   "mean_bias_shared": -0.0022602304194514478,
+   "wilcoxon": {
+    "n": 1,
+    "W": 0,
+    "z": -2.0,
+    "p": 0.9772498680518208
+   },
+   "pass": false
+  },
+  "E4|scan|contact": {
+   "windows": 20,
+   "mean_bias_shared": 0.06337171383496579,
+   "wilcoxon": {
+    "n": 20,
+    "W": 39.0,
+    "z": -2.483,
+    "p": 0.9934790397430344
+   },
+   "pass": false
+  },
+  "E4|scan|identifier": {
+   "windows": 12,
+   "mean_bias_shared": -0.6552670356813369,
+   "wilcoxon": {
+    "n": 10,
+    "W": 55.0,
+    "z": 2.752,
+    "p": 0.0029607685120743563
+   },
+   "pass": false
+  },
+  "E4|photo|contact": {
+   "windows": 20,
+   "mean_bias_shared": 0.007021624330418719,
+   "wilcoxon": {
+    "n": 18,
+    "W": 23.0,
+    "z": -2.744,
+    "p": 0.9969621932277509
+   },
+   "pass": false
+  },
+  "E4|photo|identifier": {
+   "windows": 9,
+   "mean_bias_shared": -0.6679779363292204,
+   "wilcoxon": {
+    "n": 9,
+    "W": 14.0,
+    "z": -1.066,
+    "p": 0.8568397016034703
+   },
+   "pass": false
+  }
+ },
+ "H4": {
+  "shared|text|identifier": {
+   "not_estimable_windows": 0,
+   "windows": 20,
+   "mostly_not_estimable": false
+  },
+  "shared|scan|identifier": {
+   "not_estimable_windows": 17,
+   "windows": 20,
+   "mostly_not_estimable": true
+  },
+  "shared|photo|identifier": {
+   "not_estimable_windows": 19,
+   "windows": 20,
+   "mostly_not_estimable": true
+  },
+  "indep|text|identifier": {
+   "not_estimable_windows": 0,
+   "windows": 20,
+   "mostly_not_estimable": false
+  },
+  "indep|scan|identifier": {
+   "not_estimable_windows": 17,
+   "windows": 20,
+   "mostly_not_estimable": true
+  },
+  "indep|photo|identifier": {
+   "not_estimable_windows": 20,
+   "windows": 20,
+   "mostly_not_estimable": true
+  }
+ },
+ "_note": "primary estimator rows use the shared item definition (estimate.plausible); unfiltered rows are the sensitivity analysis (t07, t07b column item_def)",
+ "H7": {
+  "PERSON": {
+   "eligible": true,
+   "gain": 0.00044424700133283146,
+   "p": 1.0
+  },
+  "PHONE": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "EMAIL": {
+   "eligible": false,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "ADDRESS": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "DOB": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "POLICY_NO": {
+   "eligible": true,
+   "gain": 0.00591715976331364,
+   "p": 1.0
+  },
+  "CLAIM_NO": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "FEIN": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "VIN": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "PLATE": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "AGENT_CODE": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "DL_NO": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "_distractor_precision_drop": 0.5308056872037915
+ },
+ "_vrdu": {
+  "note": "descriptive real-scan check (amendment A1); no hypothesis",
+  "truth": 702,
+  "filings": 400
+ }
+}

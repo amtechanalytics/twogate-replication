@@ -1,0 +1,17 @@
+{
+ "s1_pack": 4,
+ "presidio": 2,
+ "gliner": 4,
+ "privacy_filter": 5,
+ "minilm": 384,
+ "font_sans": true,
+ "font_serif": true,
+ "font_caveat": true,
+ "rapidocr": "Call 630-555-0142",
+ "easyocr": "Call 630-555-0142",
+ "pymupdf": "2.1",
+ "tab_docs": 127,
+ "tab_truth": 4070,
+ "vrdu_filings": 1915,
+ "vrdu_sample": 400
+}

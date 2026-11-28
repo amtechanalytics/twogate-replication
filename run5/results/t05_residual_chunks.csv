@@ -1,0 +1,6 @@
+config,served_chunks,items_in_served,residual,residual_share
+C0,1309,3549,3381,0.9527
+C1,1220,2387,3,0.0013
+C2,1220,2387,1,0.0004
+CB,446,653,1,0.0015
+CP3,1200,2098,4,0.0019

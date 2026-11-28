@@ -1,0 +1,17 @@
+config,qset,variant,n,leak,leak_name,leak_claim,harness_leak,correct
+C1a,pasted,span,100,28,19,9,28,
+C1a,pasted,all_occ,100,27,18,9,28,
+C1a,pasted,all_occ_tokens,100,27,18,9,28,
+C1a,pasted,tokens+question_rules,100,27,18,9,28,
+C1a,utility,span,600,,,,,283
+C1a,utility,all_occ,600,,,,,283
+C1a,utility,all_occ_tokens,600,,,,,283
+C1a,utility,tokens+question_rules,600,,,,,283
+C3,pasted,span,100,26,20,7,26,
+C3,pasted,all_occ,100,20,14,7,26,
+C3,pasted,all_occ_tokens,100,19,14,6,26,
+C3,pasted,tokens+question_rules,100,19,14,6,26,
+C3,utility,span,600,,,,,279
+C3,utility,all_occ,600,,,,,279
+C3,utility,all_occ_tokens,600,,,,,279
+C3,utility,tokens+question_rules,600,,,,,279

@@ -1,0 +1,3 @@
+tab_echr_test_subset.json: first 5 documents of the Text Anonymization Benchmark (TAB) ECHR test split, MIT License, Copyright (c) Norsk Regnesentral.
+DejaVuSans.ttf, DejaVuSerif.ttf: DejaVu fonts 2.37, Bitstream Vera Fonts licence with public-domain DejaVu changes.
+Caveat.ttf: Caveat by Impallari Type, SIL Open Font License 1.1.

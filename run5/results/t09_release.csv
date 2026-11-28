@@ -1,0 +1,12 @@
+measure,value
+anchors_ok,True
+examples,[]
+masked_truth,10346
+ocr_pages,2999
+ocr_residual_P2,0
+overlay_docs,20
+overlay_masked,398
+overlay_residual,375
+page_count_ok,True
+regenerated_docs,0
+text_residual,"{""P1"": 0, ""P2"": 0, ""P3"": 0}"

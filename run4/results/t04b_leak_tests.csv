@@ -1,0 +1,11 @@
+comparison,n_paired,first_only,second_only,p_exact,power_note,p_holm
+C0>C1|pii,300,160,0,0.0,powered,0.0
+C1>C2|pii,300,1,0,1.0,directional,1.0
+C2>C3|pii,300,0,0,1.0,directional,1.0
+C1>C3|pii,300,1,0,1.0,directional,1.0
+C1>C3|reassembly,150,0,0,1.0,directional,1.0
+C2>C3|pasted,100,74,0,0.0,powered,0.0
+C1>C1a|pasted,100,72,0,0.0,powered,0.0
+C0>C1|reassembly,150,72,0,0.0,powered,0.0
+C1>C2|reassembly,150,0,0,1.0,directional,1.0
+C2>C3|reassembly,150,0,0,1.0,directional,1.0

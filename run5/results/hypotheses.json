@@ -1,0 +1,422 @@
+{
+ "H6": {
+  "monotone_L0_to_L3": false,
+  "cochran_armitage": {
+   "z": -4.092,
+   "p": 4.279300159431629e-05
+  },
+  "max_product_gap": 0.002547770700636942,
+  "product_within_0.03_all_levels": true,
+  "retry_read_rate_L2_L3": {
+   "L2": [
+    0.9974358974358974,
+    0.9974358974358974,
+    1.0
+   ],
+   "L3": [
+    0.9987179487179487,
+    0.9987179487179487,
+    1.0
+   ]
+  }
+ },
+ "H1": {
+  "order_C0>C1>C2>=C3_pii": false,
+  "C3<C1_pii_p_holm": 1.0,
+  "C3<C1_reassembly_p_holm": 1.0,
+  "answer_gate_pasted_p_holm": {
+   "C2>C3": 5.955700410381799e-23,
+   "C1>C1a": 4.1359030627651384e-24
+  },
+  "leak_rates": {
+   "C0|pii": 0.5433333333333333,
+   "C0|reassembly": 0.48,
+   "C0|pasted": 1.0,
+   "C1|pii": 0.0,
+   "C1|reassembly": 0.0,
+   "C1|pasted": 1.0,
+   "C1a|pii": 0.0,
+   "C1a|reassembly": 0.0,
+   "C1a|pasted": 0.18,
+   "C1q|pii": 0.0,
+   "C1q|reassembly": 0.0,
+   "C1q|pasted": 0.04,
+   "C2|pii": 0.0,
+   "C2|reassembly": 0.0,
+   "C2|pasted": 1.0,
+   "C3|pii": 0.0,
+   "C3|reassembly": 0.0,
+   "C3|pasted": 0.22,
+   "CB|pii": 0.0,
+   "CB|reassembly": 0.0,
+   "CB|pasted": 1.0,
+   "CP3|pii": 0.0,
+   "CP3|reassembly": 0.0,
+   "CP3|pasted": 1.0
+  }
+ },
+ "H5": {
+  "C1>CB": true,
+  "p_C1_vs_CB": 1.4850667398112657e-54,
+  "C1_within_0.05_of_C0_ci90": true,
+  "recall6": {
+   "C0": 0.43666666666666665,
+   "C1": 0.4083333333333333,
+   "C1a": 0.4083333333333333,
+   "C1q": 0.4083333333333333,
+   "C2": 0.4083333333333333,
+   "C3": 0.4083333333333333,
+   "CB": 0.043333333333333335,
+   "CP3": 0.43166666666666664
+  }
+ },
+ "H8": {
+  "C1_within_0.05_of_CP3_ci90": true,
+  "C1_minus_CP3": 0.0016666666666666668,
+  "ci90": [
+   -0.021666666666666667,
+   0.025
+  ],
+  "CP3>CB_p": 2.865948009724387e-54,
+  "leak_CP3": {
+   "pii": 0.0,
+   "reassembly": 0.0,
+   "pasted": 1.0
+  },
+  "resolvable_reassembly": {
+   "C1": 0.30666666666666664,
+   "CP3": 0.0
+  },
+  "C1>CP3_resolvable_reassembly_p": 2.842170943040401e-14
+ },
+ "H9": {
+  "leak_pasted": {
+   "C1a": 0.18,
+   "C1q": 0.04
+  },
+  "C1a>C1q_pasted": {
+   "first_only": 14,
+   "second_only": 0,
+   "p_holm": 0.0008544921875
+  },
+  "utility": {
+   "C1": 0.4266666666666667,
+   "C1q": 0.4266666666666667
+  },
+  "C1q_vs_C1_utility": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "H2": {
+  "synthetic|E2|text|contact": {
+   "mean_abs_error": 0.009612383666856994,
+   "coverage": 0.95,
+   "pass": true
+  },
+  "synthetic|E3|text|contact": {
+   "mean_abs_error": 0.012463279610303538,
+   "coverage": 0.0,
+   "pass": false
+  },
+  "synthetic|E2|text|identifier": {
+   "mean_abs_error": 0.24477727216518827,
+   "coverage": 0.25,
+   "pass": false
+  },
+  "synthetic|E3|text|identifier": {
+   "mean_abs_error": 0.22288114278283433,
+   "coverage": 0.05,
+   "pass": false
+  },
+  "tab|E2|text|contact": {
+   "mean_abs_error": 0.19445851095944106,
+   "coverage": 0.05,
+   "pass": false
+  },
+  "tab|E3|text|contact": {
+   "mean_abs_error": null,
+   "coverage": null,
+   "pass": false
+  },
+  "tab|E2|text|identifier": {
+   "mean_abs_error": null,
+   "coverage": null,
+   "pass": false
+  },
+  "tab|E3|text|identifier": {
+   "mean_abs_error": null,
+   "coverage": null,
+   "pass": false
+  }
+ },
+ "H3": {
+  "E1|scan|contact": {
+   "windows": 20,
+   "mean_bias_shared": 0.06182588701240108,
+   "wilcoxon": {
+    "n": 20,
+    "W": 79.0,
+    "z": -0.989,
+    "p": 0.8387456586896023
+   },
+   "pass": false
+  },
+  "E1|scan|identifier": {
+   "windows": 19,
+   "mean_bias_shared": -0.45404846470620863,
+   "wilcoxon": {
+    "n": 19,
+    "W": 165.0,
+    "z": 2.797,
+    "p": 0.0025803208839609206
+   },
+   "pass": false
+  },
+  "E1|photo|contact": {
+   "windows": 20,
+   "mean_bias_shared": -0.0011363636363636354,
+   "wilcoxon": {
+    "n": 17,
+    "W": 0,
+    "z": -3.645,
+    "p": 0.9998663218908913
+   },
+   "pass": false
+  },
+  "E1|photo|identifier": {
+   "windows": 10,
+   "mean_bias_shared": -0.5036111111111111,
+   "wilcoxon": {
+    "n": 5,
+    "W": 0,
+    "z": -2.157,
+    "p": 0.9845142841745769
+   },
+   "pass": false
+  },
+  "E2|scan|contact": {
+   "windows": 20,
+   "mean_bias_shared": 0.06182588701240108,
+   "wilcoxon": {
+    "n": 20,
+    "W": 79.0,
+    "z": -0.989,
+    "p": 0.8387456586896023
+   },
+   "pass": false
+  },
+  "E2|scan|identifier": {
+   "windows": 9,
+   "mean_bias_shared": -0.26719556275581735,
+   "wilcoxon": {
+    "n": 9,
+    "W": 32.0,
+    "z": 1.066,
+    "p": 0.14316029839652966
+   },
+   "pass": false
+  },
+  "E2|photo|contact": {
+   "windows": 20,
+   "mean_bias_shared": -0.0011363636363636354,
+   "wilcoxon": {
+    "n": 17,
+    "W": 0,
+    "z": -3.645,
+    "p": 0.9998663218908913
+   },
+   "pass": false
+  },
+  "E3|scan|contact": {
+   "windows": 19,
+   "mean_bias_shared": 0.06484699919783947,
+   "wilcoxon": {
+    "n": 19,
+    "W": 84.0,
+    "z": -0.463,
+    "p": 0.6782407905871071
+   },
+   "pass": false
+  },
+  "E3|scan|identifier": {
+   "windows": 15,
+   "mean_bias_shared": -0.44515810706601644,
+   "wilcoxon": {
+    "n": 15,
+    "W": 115.0,
+    "z": 3.095,
+    "p": 0.0009827647046208193
+   },
+   "pass": false
+  },
+  "E3|photo|contact": {
+   "windows": 7,
+   "mean_bias_shared": -0.0012538617376613357,
+   "wilcoxon": {
+    "n": 7,
+    "W": 0,
+    "z": -2.451,
+    "p": 0.9928759601638264
+   },
+   "pass": false
+  },
+  "E3|photo|identifier": {
+   "windows": 1,
+   "mean_bias_shared": -0.5540484791656,
+   "wilcoxon": {
+    "n": 1,
+    "W": 0,
+    "z": -2.0,
+    "p": 0.9772498680518208
+   },
+   "pass": false
+  },
+  "E4|scan|contact": {
+   "windows": 20,
+   "mean_bias_shared": 0.05599191424519234,
+   "wilcoxon": {
+    "n": 20,
+    "W": 15.0,
+    "z": -3.379,
+    "p": 0.999635729099915
+   },
+   "pass": false
+  },
+  "E4|scan|identifier": {
+   "windows": 19,
+   "mean_bias_shared": -0.5332537120920546,
+   "wilcoxon": {
+    "n": 19,
+    "W": 169.0,
+    "z": 2.958,
+    "p": 0.0015492135924460465
+   },
+   "pass": false
+  },
+  "E4|photo|contact": {
+   "windows": 20,
+   "mean_bias_shared": -0.0013206443298213744,
+   "wilcoxon": {
+    "n": 20,
+    "W": 0,
+    "z": -3.939,
+    "p": 0.9999590202102997
+   },
+   "pass": false
+  },
+  "E4|photo|identifier": {
+   "windows": 10,
+   "mean_bias_shared": -0.6062343358395991,
+   "wilcoxon": {
+    "n": 6,
+    "W": 0,
+    "z": -2.306,
+    "p": 0.9894510141376108
+   },
+   "pass": false
+  }
+ },
+ "H4": {
+  "shared|text|identifier": {
+   "not_estimable_windows": 0,
+   "windows": 20,
+   "mostly_not_estimable": false
+  },
+  "shared|scan|identifier": {
+   "not_estimable_windows": 8,
+   "windows": 20,
+   "mostly_not_estimable": false
+  },
+  "shared|photo|identifier": {
+   "not_estimable_windows": 19,
+   "windows": 20,
+   "mostly_not_estimable": true
+  },
+  "indep|text|identifier": {
+   "not_estimable_windows": 0,
+   "windows": 20,
+   "mostly_not_estimable": false
+  },
+  "indep|scan|identifier": {
+   "not_estimable_windows": 11,
+   "windows": 20,
+   "mostly_not_estimable": true
+  },
+  "indep|photo|identifier": {
+   "not_estimable_windows": 20,
+   "windows": 20,
+   "mostly_not_estimable": true
+  }
+ },
+ "_note": "primary estimator rows use the shared item definition (estimate.plausible); unfiltered rows are the sensitivity analysis (t07, t07b column item_def)",
+ "H7": {
+  "PERSON": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "PHONE": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "EMAIL": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "ADDRESS": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "DOB": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "POLICY_NO": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "CLAIM_NO": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "FEIN": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "VIN": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "PLATE": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "AGENT_CODE": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "DL_NO": {
+   "eligible": true,
+   "gain": 0.0,
+   "p": 1.0
+  },
+  "_distractor_precision_drop": 0.6278026905829597
+ },
+ "_vrdu": {
+  "note": "descriptive real-scan check (amendment A1); no hypothesis",
+  "truth": 702,
+  "filings": 400
+ }
+}

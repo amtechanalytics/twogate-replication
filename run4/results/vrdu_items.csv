@@ -1,0 +1,703 @@
+id,doc,template,field,page,page_type,meta_header,S1,S2,S3,ens,ocr_read,layer_read_at_box,pf_shared,pf_indep,residual_text_at_box,residual_ocr_at_box,raw_page_has_value,masked_page_has_value
+vrdu1018:registration_num:0,vrdu1018,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1018:signer_name:0,vrdu1018,Short-Form,signer_name,1,text-layer,0,0,0,1,1,1,1,1,0,1,0,1,1
+vrdu1891:registration_num:0,vrdu1891,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1891:signer_name:0,vrdu1891,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1653:registration_num:0,vrdu1653,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1653:signer_name:0,vrdu1653,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,0,0,0,0,1,0
+vrdu1308:registration_num:0,vrdu1308,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1128:registration_num:0,vrdu1128,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1128:signer_name:0,vrdu1128,Amendment,signer_name,1,text-layer,0,0,0,1,1,1,1,1,1,0,0,1,0
+vrdu0135:registration_num:0,vrdu0135,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0135:signer_name:0,vrdu0135,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu0928:registration_num:0,vrdu0928,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1282:registration_num:0,vrdu1282,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1282:signer_name:0,vrdu1282,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,0,0,0,0,1,0
+vrdu1780:registration_num:0,vrdu1780,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1683:registration_num:0,vrdu1683,Short-Form,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1683:signer_name:0,vrdu1683,Short-Form,signer_name,1,text-layer,0,0,0,0,0,1,0,0,0,0,,0,0
+vrdu0674:registration_num:0,vrdu0674,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0674:signer_name:0,vrdu0674,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu0309:registration_num:0,vrdu0309,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0309:signer_name:0,vrdu0309,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu1673:registration_num:0,vrdu1673,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1673:signer_name:0,vrdu1673,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0158:registration_num:0,vrdu0158,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,1,0,,1,1
+vrdu0158:signer_name:0,vrdu0158,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu0721:registration_num:0,vrdu0721,Short-Form,registration_num,0,text-layer,1,0,0,1,1,1,0,0,0,0,0,1,1
+vrdu0304:registration_num:0,vrdu0304,Dissemination Report,registration_num,0,text-layer,1,0,0,1,1,1,0,0,0,0,0,1,0
+vrdu0304:signer_name:0,vrdu0304,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu0127:registration_num:0,vrdu0127,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0586:registration_num:0,vrdu0586,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0586:signer_name:0,vrdu0586,Dissemination Report,signer_name,1,image-only,0,0,0,1,1,1,0,0,0,0,0,1,0
+vrdu1513:registration_num:0,vrdu1513,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1860:registration_num:0,vrdu1860,Amendment,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1860:signer_name:0,vrdu1860,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,0,1,0,0,0,0,0
+vrdu0511:registration_num:0,vrdu0511,Dissemination Report,registration_num,0,text-layer,1,0,0,1,1,1,0,0,0,0,0,1,0
+vrdu0511:signer_name:0,vrdu0511,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu0734:registration_num:0,vrdu0734,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0672:registration_num:0,vrdu0672,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0672:signer_name:0,vrdu0672,Amendment,signer_name,1,image-only,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1339:registration_num:0,vrdu1339,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu0990:registration_num:0,vrdu0990,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu0990:signer_name:0,vrdu0990,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1088:registration_num:0,vrdu1088,Short-Form,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1408:registration_num:0,vrdu1408,Short-Form,registration_num,0,text-layer,0,0,0,1,1,1,1,0,1,0,0,1,0
+vrdu1214:registration_num:0,vrdu1214,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1214:signer_name:0,vrdu1214,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0053:registration_num:0,vrdu0053,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0100:registration_num:0,vrdu0100,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0100:signer_name:0,vrdu0100,Amendment,signer_name,0,text-layer,1,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu1712:registration_num:0,vrdu1712,Short-Form,registration_num,0,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1712:signer_name:0,vrdu1712,Short-Form,signer_name,1,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1546:registration_num:0,vrdu1546,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1546:signer_name:0,vrdu1546,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,0,1,0,0,0,0,0
+vrdu0594:registration_num:0,vrdu0594,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0594:signer_name:0,vrdu0594,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu0113:registration_num:0,vrdu0113,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0113:signer_name:0,vrdu0113,Amendment,signer_name,1,image-only,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu0097:registration_num:0,vrdu0097,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0097:signer_name:0,vrdu0097,Amendment,signer_name,0,text-layer,1,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu1276:registration_num:0,vrdu1276,Short-Form,registration_num,0,text-layer,0,0,1,0,1,1,1,0,0,0,0,1,0
+vrdu0280:registration_num:0,vrdu0280,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0280:signer_name:0,vrdu0280,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,0,0
+vrdu1867:registration_num:0,vrdu1867,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1867:signer_name:0,vrdu1867,Amendment,signer_name,1,text-layer,0,0,0,1,1,1,1,1,1,0,0,1,0
+vrdu1482:registration_num:0,vrdu1482,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1482:signer_name:0,vrdu1482,Amendment,signer_name,1,text-layer,0,0,0,1,1,1,0,1,0,0,0,0,0
+vrdu0410:registration_num:0,vrdu0410,Dissemination Report,registration_num,0,text-layer,1,0,0,1,1,1,0,0,0,0,0,1,0
+vrdu0410:signer_name:0,vrdu0410,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu0322:registration_num:0,vrdu0322,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0322:signer_name:0,vrdu0322,Dissemination Report,signer_name,1,image-only,0,0,0,1,1,1,0,1,1,0,0,1,0
+vrdu0935:registration_num:0,vrdu0935,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0935:signer_name:0,vrdu0935,Short-Form,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu0720:registration_num:0,vrdu0720,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0720:signer_name:0,vrdu0720,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu0079:registration_num:0,vrdu0079,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0079:signer_name:0,vrdu0079,Amendment,signer_name,0,text-layer,1,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu1311:registration_num:0,vrdu1311,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1311:signer_name:0,vrdu1311,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1501:registration_num:0,vrdu1501,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1501:signer_name:0,vrdu1501,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1793:registration_num:0,vrdu1793,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1793:signer_name:0,vrdu1793,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu1352:registration_num:0,vrdu1352,Short-Form,registration_num,0,text-layer,0,0,0,1,1,1,1,0,1,0,0,1,0
+vrdu1333:registration_num:0,vrdu1333,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1333:signer_name:0,vrdu1333,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,0,0,0,1,0
+vrdu0493:registration_num:0,vrdu0493,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0493:signer_name:0,vrdu0493,Dissemination Report,signer_name,1,image-only,0,0,0,1,1,1,0,1,0,0,0,0,0
+vrdu0025:registration_num:0,vrdu0025,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1233:registration_num:0,vrdu1233,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1233:signer_name:0,vrdu1233,Short-Form,signer_name,1,text-layer,0,0,0,1,1,1,1,1,0,0,0,1,0
+vrdu1858:registration_num:0,vrdu1858,Short-Form,registration_num,0,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1341:registration_num:0,vrdu1341,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1341:signer_name:0,vrdu1341,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0104:registration_num:0,vrdu0104,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0104:signer_name:0,vrdu0104,Amendment,signer_name,0,text-layer,1,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1625:registration_num:0,vrdu1625,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1625:signer_name:0,vrdu1625,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,0,0,0,0,1,0
+vrdu0745:registration_num:0,vrdu0745,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1721:registration_num:0,vrdu1721,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1721:signer_name:0,vrdu1721,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1196:registration_num:0,vrdu1196,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1196:signer_name:0,vrdu1196,Amendment,signer_name,1,text-layer,0,0,0,1,1,1,0,1,0,0,0,0,0
+vrdu1060:registration_num:0,vrdu1060,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1060:signer_name:0,vrdu1060,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,0,0,0,0,1,0
+vrdu1267:registration_num:0,vrdu1267,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu0189:registration_num:0,vrdu0189,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0189:signer_name:0,vrdu0189,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu0889:registration_num:0,vrdu0889,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1904:registration_num:0,vrdu1904,Short-Form,registration_num,0,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1904:signer_name:0,vrdu1904,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,0,0,0,0,1,0
+vrdu0441:registration_num:0,vrdu0441,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,1,0,,1,1
+vrdu0441:signer_name:0,vrdu0441,Amendment,signer_name,1,image-only,0,0,0,0,0,1,0,0,0,0,,0,0
+vrdu1517:registration_num:0,vrdu1517,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1517:signer_name:0,vrdu1517,Amendment,signer_name,1,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu0560:registration_num:0,vrdu0560,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0560:signer_name:0,vrdu0560,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu1411:registration_num:0,vrdu1411,Amendment,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1411:signer_name:0,vrdu1411,Amendment,signer_name,1,text-layer,0,0,0,1,1,1,1,1,1,0,0,1,0
+vrdu0957:registration_num:0,vrdu0957,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0957:signer_name:0,vrdu0957,Short-Form,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu0028:registration_num:0,vrdu0028,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0028:signer_name:0,vrdu0028,Amendment,signer_name,0,text-layer,1,0,1,0,1,1,0,0,0,0,0,0,0
+vrdu1330:registration_num:0,vrdu1330,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1330:signer_name:0,vrdu1330,Amendment,signer_name,1,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1064:registration_num:0,vrdu1064,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1152:registration_num:0,vrdu1152,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1152:signer_name:0,vrdu1152,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1327:registration_num:0,vrdu1327,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1327:signer_name:0,vrdu1327,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0388:registration_num:0,vrdu0388,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0388:signer_name:0,vrdu0388,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,0,1,0,0,1,0
+vrdu1504:registration_num:0,vrdu1504,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1504:signer_name:0,vrdu1504,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,0,0,0,0,1,0
+vrdu1594:registration_num:0,vrdu1594,Short-Form,registration_num,0,text-layer,0,0,1,0,1,1,1,0,1,0,0,1,0
+vrdu1594:signer_name:0,vrdu1594,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0517:signer_name:0,vrdu0517,Dissemination Report,signer_name,1,image-only,0,0,0,1,1,1,0,0,1,0,0,1,0
+vrdu0517:registration_num:0,vrdu0517,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0639:registration_num:0,vrdu0639,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0639:signer_name:0,vrdu0639,Amendment,signer_name,1,image-only,0,0,0,1,1,1,0,1,0,0,0,0,0
+vrdu0484:registration_num:0,vrdu0484,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0484:signer_name:0,vrdu0484,Dissemination Report,signer_name,1,image-only,0,0,0,0,0,1,0,0,0,0,,0,0
+vrdu1234:registration_num:0,vrdu1234,Short-Form,registration_num,0,text-layer,0,0,1,0,1,1,1,0,0,0,0,1,0
+vrdu1234:signer_name:0,vrdu1234,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1218:registration_num:0,vrdu1218,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1218:signer_name:0,vrdu1218,Amendment,signer_name,1,text-layer,0,0,0,1,1,1,0,0,0,0,0,0,0
+vrdu0490:registration_num:0,vrdu0490,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0490:signer_name:0,vrdu0490,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu1591:registration_num:0,vrdu1591,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1591:signer_name:0,vrdu1591,Short-Form,signer_name,1,text-layer,0,0,0,0,0,1,1,0,0,0,,0,0
+vrdu0047:registration_num:0,vrdu0047,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0047:signer_name:0,vrdu0047,Amendment,signer_name,0,text-layer,1,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1302:registration_num:0,vrdu1302,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1302:signer_name:0,vrdu1302,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1434:registration_num:0,vrdu1434,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1434:signer_name:0,vrdu1434,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0302:registration_num:0,vrdu0302,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0302:signer_name:0,vrdu0302,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu0485:registration_num:0,vrdu0485,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0485:signer_name:0,vrdu0485,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1588:registration_num:0,vrdu1588,Short-Form,registration_num,0,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1588:signer_name:0,vrdu1588,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1664:registration_num:0,vrdu1664,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1664:signer_name:0,vrdu1664,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1195:registration_num:0,vrdu1195,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1195:signer_name:0,vrdu1195,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0070:registration_num:0,vrdu0070,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0070:signer_name:0,vrdu0070,Amendment,signer_name,0,text-layer,1,0,1,1,1,1,0,0,0,0,0,0,0
+vrdu0612:registration_num:0,vrdu0612,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0612:signer_name:0,vrdu0612,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,0,0
+vrdu1154:registration_num:0,vrdu1154,Short-Form,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1742:registration_num:0,vrdu1742,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1742:signer_name:0,vrdu1742,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1537:registration_num:0,vrdu1537,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1011:registration_num:0,vrdu1011,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1011:signer_name:0,vrdu1011,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0987:registration_num:0,vrdu0987,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu0987:signer_name:0,vrdu0987,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0217:registration_num:0,vrdu0217,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0217:signer_name:0,vrdu0217,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu1228:registration_num:0,vrdu1228,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1228:signer_name:0,vrdu1228,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0750:registration_num:0,vrdu0750,Short-Form,registration_num,0,text-layer,1,0,0,1,1,1,0,1,1,0,0,1,0
+vrdu1448:registration_num:0,vrdu1448,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1448:signer_name:0,vrdu1448,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1753:registration_num:0,vrdu1753,Short-Form,registration_num,0,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1753:signer_name:0,vrdu1753,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0811:registration_num:0,vrdu0811,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0147:registration_num:0,vrdu0147,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0801:registration_num:0,vrdu0801,Short-Form,registration_num,0,text-layer,1,0,0,0,0,0,0,0,0,0,,1,1
+vrdu0098:registration_num:0,vrdu0098,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1260:registration_num:0,vrdu1260,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu0212:registration_num:0,vrdu0212,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0212:signer_name:0,vrdu0212,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu0429:registration_num:0,vrdu0429,Dissemination Report,registration_num,0,text-layer,1,0,0,1,1,1,0,0,0,0,0,1,0
+vrdu0429:signer_name:0,vrdu0429,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu0228:registration_num:0,vrdu0228,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0228:signer_name:0,vrdu0228,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu1642:registration_num:0,vrdu1642,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1642:signer_name:0,vrdu1642,Amendment,signer_name,1,text-layer,0,0,0,1,1,1,0,0,0,0,0,0,0
+vrdu1256:registration_num:0,vrdu1256,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu0769:registration_num:0,vrdu0769,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,1,0,,1,1
+vrdu1580:registration_num:0,vrdu1580,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1580:signer_name:0,vrdu1580,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1872:registration_num:0,vrdu1872,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0394:registration_num:0,vrdu0394,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0394:signer_name:0,vrdu0394,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,0,1,0,0,1,0
+vrdu0177:registration_num:0,vrdu0177,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0177:signer_name:0,vrdu0177,Amendment,signer_name,1,image-only,0,0,0,0,0,1,0,0,0,0,,0,0
+vrdu1044:registration_num:0,vrdu1044,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1044:signer_name:0,vrdu1044,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,0,1,0,0,0,0,0
+vrdu0269:registration_num:0,vrdu0269,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0269:signer_name:0,vrdu0269,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,0,0
+vrdu0500:registration_num:0,vrdu0500,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0500:signer_name:0,vrdu0500,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1659:registration_num:0,vrdu1659,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1659:signer_name:0,vrdu1659,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0534:registration_num:0,vrdu0534,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0534:signer_name:0,vrdu0534,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1112:registration_num:0,vrdu1112,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu0393:registration_num:0,vrdu0393,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0393:signer_name:0,vrdu0393,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1254:registration_num:0,vrdu1254,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,1,1,0,,1,1
+vrdu1254:signer_name:0,vrdu1254,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,0,0,0,0,0
+vrdu1737:registration_num:0,vrdu1737,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1737:signer_name:0,vrdu1737,Amendment,signer_name,1,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu0013:registration_num:0,vrdu0013,Amendment,registration_num,0,text-layer,1,0,0,0,0,0,0,0,0,0,,1,1
+vrdu0013:registration_num:1,vrdu0013,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0013:signer_name:0,vrdu0013,Amendment,signer_name,2,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu1144:registration_num:0,vrdu1144,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,1,1,0,,1,1
+vrdu1144:signer_name:0,vrdu1144,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,0,0,0,1,0
+vrdu0888:registration_num:0,vrdu0888,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,1,0,0,,1,1
+vrdu0888:signer_name:0,vrdu0888,Short-Form,signer_name,1,image-only,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1855:registration_num:0,vrdu1855,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1855:signer_name:0,vrdu1855,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0692:registration_num:0,vrdu0692,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0692:signer_name:0,vrdu0692,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,0,0
+vrdu0707:registration_num:0,vrdu0707,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0707:signer_name:0,vrdu0707,Amendment,signer_name,1,image-only,0,0,0,1,1,1,0,0,0,0,0,1,0
+vrdu1216:registration_num:0,vrdu1216,Short-Form,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1216:signer_name:0,vrdu1216,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0024:registration_num:0,vrdu0024,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0251:registration_num:0,vrdu0251,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0251:signer_name:0,vrdu0251,Dissemination Report,signer_name,0,text-layer,1,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu0288:registration_num:0,vrdu0288,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0288:signer_name:0,vrdu0288,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu0848:registration_num:0,vrdu0848,Short-Form,registration_num,0,image-only,0,0,0,0,0,0,0,0,0,0,,1,0
+vrdu0381:registration_num:0,vrdu0381,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,0,0,0,0,0,,1,1
+vrdu0381:signer_name:0,vrdu0381,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,0,0
+vrdu1283:registration_num:0,vrdu1283,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1283:signer_name:0,vrdu1283,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0618:registration_num:0,vrdu0618,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0618:signer_name:0,vrdu0618,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,0,0
+vrdu1641:registration_num:0,vrdu1641,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1641:signer_name:0,vrdu1641,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,0,0,0,0,0,0,0
+vrdu0064:registration_num:0,vrdu0064,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0064:signer_name:0,vrdu0064,Amendment,signer_name,0,text-layer,1,0,0,1,1,1,0,1,0,0,0,1,0
+vrdu0851:registration_num:0,vrdu0851,Short-Form,registration_num,0,text-layer,1,0,0,1,1,1,0,0,0,0,0,1,1
+vrdu0851:signer_name:0,vrdu0851,Short-Form,signer_name,1,image-only,0,0,0,0,0,1,0,0,0,0,,0,0
+vrdu1101:registration_num:0,vrdu1101,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1101:signer_name:0,vrdu1101,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0968:registration_num:0,vrdu0968,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,1,0,0,,1,1
+vrdu0968:signer_name:0,vrdu0968,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,0,1,0,0,1,0
+vrdu0196:registration_num:0,vrdu0196,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0196:signer_name:0,vrdu0196,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu0323:registration_num:0,vrdu0323,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0323:signer_name:0,vrdu0323,Dissemination Report,signer_name,0,text-layer,1,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu1601:registration_num:0,vrdu1601,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1601:signer_name:0,vrdu1601,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,0,0,0,0,1,0
+vrdu1522:registration_num:0,vrdu1522,Short-Form,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1522:signer_name:0,vrdu1522,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1206:registration_num:0,vrdu1206,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1758:registration_num:0,vrdu1758,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1758:signer_name:0,vrdu1758,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0950:registration_num:0,vrdu0950,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0950:signer_name:0,vrdu0950,Amendment,signer_name,2,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1778:registration_num:0,vrdu1778,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1778:signer_name:0,vrdu1778,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,0,0,0,0,0
+vrdu0637:registration_num:0,vrdu0637,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0637:signer_name:0,vrdu0637,Amendment,signer_name,1,image-only,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1156:registration_num:0,vrdu1156,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu0711:registration_num:0,vrdu0711,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0711:signer_name:0,vrdu0711,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1496:registration_num:0,vrdu1496,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1496:signer_name:0,vrdu1496,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,0,1,0,0,0,0,0
+vrdu1389:registration_num:0,vrdu1389,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1700:registration_num:0,vrdu1700,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1700:signer_name:0,vrdu1700,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1186:registration_num:0,vrdu1186,Short-Form,registration_num,0,image-only,0,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1186:signer_name:0,vrdu1186,Short-Form,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu0325:registration_num:0,vrdu0325,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0325:signer_name:0,vrdu0325,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu0771:registration_num:0,vrdu0771,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,1,0,,1,1
+vrdu0741:registration_num:0,vrdu0741,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,1,0,,1,1
+vrdu1806:registration_num:0,vrdu1806,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1806:signer_name:0,vrdu1806,Short-Form,signer_name,1,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu0718:registration_num:0,vrdu0718,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0718:signer_name:0,vrdu0718,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu0340:registration_num:0,vrdu0340,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0340:signer_name:0,vrdu0340,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu1074:registration_num:0,vrdu1074,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1074:signer_name:0,vrdu1074,Amendment,signer_name,1,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1603:registration_num:0,vrdu1603,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1603:signer_name:0,vrdu1603,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0983:registration_num:0,vrdu0983,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu0983:signer_name:0,vrdu0983,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0496:registration_num:0,vrdu0496,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0496:signer_name:0,vrdu0496,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,0,1,0,0,1,0
+vrdu0527:registration_num:0,vrdu0527,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0527:signer_name:0,vrdu0527,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1295:registration_num:0,vrdu1295,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1047:registration_num:0,vrdu1047,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1047:signer_name:0,vrdu1047,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0235:registration_num:0,vrdu0235,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0235:signer_name:0,vrdu0235,Dissemination Report,signer_name,0,text-layer,1,0,1,1,1,1,0,0,1,0,0,1,0
+vrdu1851:registration_num:0,vrdu1851,Amendment,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1851:signer_name:0,vrdu1851,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1304:registration_num:0,vrdu1304,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1304:signer_name:0,vrdu1304,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,0,0
+vrdu0039:registration_num:0,vrdu0039,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0387:registration_num:0,vrdu0387,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0387:signer_name:0,vrdu0387,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1844:registration_num:0,vrdu1844,Short-Form,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1734:registration_num:0,vrdu1734,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1197:registration_num:0,vrdu1197,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1197:signer_name:0,vrdu1197,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0328:registration_num:0,vrdu0328,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0272:registration_num:0,vrdu0272,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0272:signer_name:0,vrdu0272,Dissemination Report,signer_name,0,text-layer,1,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu0897:registration_num:0,vrdu0897,Short-Form,registration_num,0,text-layer,1,0,0,1,1,1,0,0,0,0,0,1,1
+vrdu0897:signer_name:0,vrdu0897,Short-Form,signer_name,1,image-only,0,0,0,1,1,1,0,0,0,0,0,0,0
+vrdu1835:registration_num:0,vrdu1835,Short-Form,registration_num,0,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1661:registration_num:0,vrdu1661,Short-Form,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1661:signer_name:0,vrdu1661,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,0,0,0,1,0
+vrdu0471:registration_num:0,vrdu0471,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0471:signer_name:0,vrdu0471,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu0151:registration_num:0,vrdu0151,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0151:signer_name:0,vrdu0151,Dissemination Report,signer_name,0,text-layer,1,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu0783:registration_num:0,vrdu0783,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,1,0,,1,1
+vrdu1293:registration_num:0,vrdu1293,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1293:signer_name:0,vrdu1293,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,0,0,0,1,0
+vrdu1490:registration_num:0,vrdu1490,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1608:registration_num:0,vrdu1608,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1608:signer_name:0,vrdu1608,Amendment,signer_name,1,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1779:registration_num:0,vrdu1779,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1779:signer_name:0,vrdu1779,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0310:registration_num:0,vrdu0310,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0310:signer_name:0,vrdu0310,Dissemination Report,signer_name,0,text-layer,1,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu0476:registration_num:0,vrdu0476,Amendment,registration_num,0,text-layer,1,0,0,1,1,1,0,0,0,0,0,1,0
+vrdu0476:signer_name:0,vrdu0476,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,0,0
+vrdu0035:registration_num:0,vrdu0035,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0035:signer_name:0,vrdu0035,Amendment,signer_name,0,text-layer,1,0,0,0,0,0,0,0,0,0,,0,0
+vrdu0565:registration_num:0,vrdu0565,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0565:signer_name:0,vrdu0565,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu1652:registration_num:0,vrdu1652,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1652:signer_name:0,vrdu1652,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1182:registration_num:0,vrdu1182,Short-Form,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1783:registration_num:0,vrdu1783,Short-Form,registration_num,0,image-only,0,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1783:signer_name:0,vrdu1783,Short-Form,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1629:registration_num:0,vrdu1629,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1629:signer_name:0,vrdu1629,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,0,0
+vrdu1093:registration_num:0,vrdu1093,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,1,1,0,,1,1
+vrdu1093:signer_name:0,vrdu1093,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1149:registration_num:0,vrdu1149,Amendment,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1149:signer_name:0,vrdu1149,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0355:registration_num:0,vrdu0355,Dissemination Report,registration_num,0,text-layer,1,0,0,1,1,1,0,0,0,0,0,1,0
+vrdu0355:signer_name:0,vrdu0355,Dissemination Report,signer_name,1,image-only,0,0,0,1,1,1,0,0,0,0,0,1,0
+vrdu0337:registration_num:0,vrdu0337,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0337:signer_name:0,vrdu0337,Dissemination Report,signer_name,1,image-only,0,0,0,1,1,1,0,1,0,0,0,1,0
+vrdu1890:registration_num:0,vrdu1890,Amendment,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1890:signer_name:0,vrdu1890,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1069:registration_num:0,vrdu1069,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1359:registration_num:0,vrdu1359,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1359:signer_name:0,vrdu1359,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1035:registration_num:0,vrdu1035,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1035:signer_name:0,vrdu1035,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0696:registration_num:0,vrdu0696,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0696:signer_name:0,vrdu0696,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1439:registration_num:0,vrdu1439,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1334:registration_num:0,vrdu1334,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1334:signer_name:0,vrdu1334,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1861:registration_num:0,vrdu1861,Short-Form,registration_num,0,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1861:signer_name:0,vrdu1861,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0068:registration_num:0,vrdu0068,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0043:registration_num:0,vrdu0043,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0043:signer_name:0,vrdu0043,Amendment,signer_name,0,text-layer,1,0,0,0,0,0,0,0,0,0,,0,0
+vrdu0460:registration_num:0,vrdu0460,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0460:signer_name:0,vrdu0460,Dissemination Report,signer_name,0,text-layer,1,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu0508:registration_num:0,vrdu0508,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0508:signer_name:0,vrdu0508,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu0136:registration_num:0,vrdu0136,Amendment,registration_num,0,text-layer,1,0,0,1,1,1,0,0,0,0,0,1,0
+vrdu1478:registration_num:0,vrdu1478,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0444:registration_num:0,vrdu0444,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0444:signer_name:0,vrdu0444,Dissemination Report,signer_name,1,image-only,0,0,0,1,1,1,0,1,0,0,0,1,0
+vrdu0791:registration_num:0,vrdu0791,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0829:registration_num:0,vrdu0829,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,1,1,0,,1,1
+vrdu1057:registration_num:0,vrdu1057,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1057:signer_name:0,vrdu1057,Short-Form,signer_name,0,text-layer,0,0,0,0,0,1,1,1,1,0,,1,1
+vrdu0166:registration_num:0,vrdu0166,Amendment,registration_num,0,text-layer,1,0,0,0,0,0,0,0,0,0,,1,1
+vrdu1024:registration_num:0,vrdu1024,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1397:registration_num:0,vrdu1397,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1026:registration_num:0,vrdu1026,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1560:registration_num:0,vrdu1560,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1560:signer_name:0,vrdu1560,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0898:registration_num:0,vrdu0898,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1529:registration_num:0,vrdu1529,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1529:signer_name:0,vrdu1529,Amendment,signer_name,1,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu0021:registration_num:0,vrdu0021,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0108:registration_num:0,vrdu0108,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0675:registration_num:0,vrdu0675,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0675:signer_name:0,vrdu0675,Amendment,signer_name,1,image-only,0,0,0,1,1,1,0,0,0,0,0,0,0
+vrdu0727:registration_num:0,vrdu0727,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1063:registration_num:0,vrdu1063,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1816:registration_num:0,vrdu1816,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1816:signer_name:0,vrdu1816,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0305:registration_num:0,vrdu0305,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0305:signer_name:0,vrdu0305,Dissemination Report,signer_name,1,image-only,0,0,0,1,1,1,0,1,0,0,0,1,0
+vrdu1440:registration_num:0,vrdu1440,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu0564:registration_num:0,vrdu0564,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0564:signer_name:0,vrdu0564,Dissemination Report,signer_name,0,text-layer,1,0,0,1,1,1,0,1,0,0,0,1,0
+vrdu0937:registration_num:0,vrdu0937,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0937:signer_name:0,vrdu0937,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1801:registration_num:0,vrdu1801,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1801:signer_name:0,vrdu1801,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1660:registration_num:0,vrdu1660,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1660:signer_name:0,vrdu1660,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1366:registration_num:0,vrdu1366,Short-Form,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1366:signer_name:0,vrdu1366,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1173:registration_num:0,vrdu1173,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1173:signer_name:0,vrdu1173,Amendment,signer_name,1,text-layer,0,0,0,1,1,1,0,0,0,0,0,0,0
+vrdu0513:registration_num:0,vrdu0513,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0513:signer_name:0,vrdu0513,Dissemination Report,signer_name,1,image-only,0,0,1,0,1,1,0,1,0,0,0,1,0
+vrdu0579:registration_num:0,vrdu0579,Amendment,registration_num,0,text-layer,1,0,0,1,1,1,0,0,0,0,0,1,0
+vrdu1829:registration_num:0,vrdu1829,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1829:signer_name:0,vrdu1829,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0399:registration_num:0,vrdu0399,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0399:signer_name:0,vrdu0399,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu1115:registration_num:0,vrdu1115,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu0003:registration_num:0,vrdu0003,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0003:registration_num:1,vrdu0003,Amendment,registration_num,0,text-layer,1,0,0,0,0,0,0,0,0,0,,1,1
+vrdu0003:signer_name:0,vrdu0003,Amendment,signer_name,2,image-only,0,0,1,0,1,1,0,0,0,0,0,1,0
+vrdu0876:registration_num:0,vrdu0876,Short-Form,registration_num,0,text-layer,1,0,0,1,1,1,0,1,1,0,0,1,0
+vrdu1798:registration_num:0,vrdu1798,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu0862:registration_num:0,vrdu0862,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1236:registration_num:0,vrdu1236,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0841:registration_num:0,vrdu0841,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0481:registration_num:0,vrdu0481,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0481:signer_name:0,vrdu0481,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu1791:registration_num:0,vrdu1791,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1791:signer_name:0,vrdu1791,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,0,0,0,0,0
+vrdu0452:registration_num:0,vrdu0452,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0452:signer_name:0,vrdu0452,Dissemination Report,signer_name,0,text-layer,1,0,0,1,1,1,0,0,0,0,0,1,0
+vrdu0250:registration_num:0,vrdu0250,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0250:signer_name:0,vrdu0250,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu0826:registration_num:0,vrdu0826,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1868:registration_num:0,vrdu1868,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1868:signer_name:0,vrdu1868,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,0,0,0,1,0
+vrdu1567:registration_num:0,vrdu1567,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1567:signer_name:0,vrdu1567,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0670:registration_num:0,vrdu0670,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0670:signer_name:0,vrdu0670,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,0,0
+vrdu1237:registration_num:0,vrdu1237,Short-Form,registration_num,0,text-layer,0,0,0,1,1,1,0,0,0,0,0,1,0
+vrdu0614:registration_num:0,vrdu0614,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0614:signer_name:0,vrdu0614,Amendment,signer_name,1,image-only,0,0,0,0,0,1,0,0,0,0,,0,0
+vrdu0384:registration_num:0,vrdu0384,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0384:signer_name:0,vrdu0384,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1590:registration_num:0,vrdu1590,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1590:signer_name:0,vrdu1590,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1375:registration_num:0,vrdu1375,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1375:signer_name:0,vrdu1375,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,0,0,0,0,1,0
+vrdu1030:registration_num:0,vrdu1030,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1030:signer_name:0,vrdu1030,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,0,0,0,1,0
+vrdu0516:registration_num:0,vrdu0516,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0516:signer_name:0,vrdu0516,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu1685:registration_num:0,vrdu1685,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1685:signer_name:0,vrdu1685,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,0,0,0,0,0,0
+vrdu0173:registration_num:0,vrdu0173,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0173:signer_name:0,vrdu0173,Dissemination Report,signer_name,0,text-layer,1,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu0592:registration_num:0,vrdu0592,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0592:signer_name:0,vrdu0592,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu0275:registration_num:0,vrdu0275,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0275:signer_name:0,vrdu0275,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu0706:registration_num:0,vrdu0706,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0706:signer_name:0,vrdu0706,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1556:registration_num:0,vrdu1556,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1556:signer_name:0,vrdu1556,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1468:registration_num:0,vrdu1468,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1468:signer_name:0,vrdu1468,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1785:registration_num:0,vrdu1785,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,1,1,0,,1,1
+vrdu1785:signer_name:0,vrdu1785,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,0,0,0,0,1,0
+vrdu1609:registration_num:0,vrdu1609,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1161:registration_num:0,vrdu1161,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1161:signer_name:0,vrdu1161,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0474:registration_num:0,vrdu0474,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0474:signer_name:0,vrdu0474,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu0005:signer_name:0,vrdu0005,Amendment,signer_name,2,image-only,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu0005:registration_num:0,vrdu0005,Amendment,registration_num,0,text-layer,1,0,0,0,0,0,0,0,0,0,,1,1
+vrdu0967:registration_num:0,vrdu0967,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu0967:signer_name:0,vrdu0967,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0182:registration_num:0,vrdu0182,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0182:signer_name:0,vrdu0182,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu0921:registration_num:0,vrdu0921,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,1,0,,1,1
+vrdu0733:registration_num:0,vrdu0733,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0733:signer_name:0,vrdu0733,Short-Form,signer_name,1,image-only,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu0049:registration_num:0,vrdu0049,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0049:signer_name:0,vrdu0049,Amendment,signer_name,0,text-layer,1,0,0,0,0,0,0,0,0,0,,0,0
+vrdu0907:registration_num:0,vrdu0907,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,1,1,0,,1,1
+vrdu0254:registration_num:0,vrdu0254,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0254:signer_name:0,vrdu0254,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu1036:registration_num:0,vrdu1036,Amendment,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1036:signer_name:0,vrdu1036,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0631:registration_num:0,vrdu0631,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0631:signer_name:0,vrdu0631,Amendment,signer_name,1,image-only,0,0,0,1,1,1,0,0,0,0,0,1,0
+vrdu0084:registration_num:0,vrdu0084,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1377:registration_num:0,vrdu1377,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1377:signer_name:0,vrdu1377,Short-Form,signer_name,1,text-layer,0,0,0,1,1,1,1,1,1,0,0,1,0
+vrdu0375:registration_num:0,vrdu0375,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0375:signer_name:0,vrdu0375,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu1564:registration_num:0,vrdu1564,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu0812:registration_num:0,vrdu0812,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,1,0,0,,1,1
+vrdu0566:registration_num:0,vrdu0566,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0566:signer_name:0,vrdu0566,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu0403:registration_num:0,vrdu0403,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,0,0,0,0,0,,1,1
+vrdu0403:signer_name:0,vrdu0403,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,0,0
+vrdu1696:registration_num:0,vrdu1696,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu0648:registration_num:0,vrdu0648,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0648:signer_name:0,vrdu0648,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,0,0
+vrdu1595:registration_num:0,vrdu1595,Short-Form,registration_num,0,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1595:signer_name:0,vrdu1595,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0285:registration_num:0,vrdu0285,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0285:signer_name:0,vrdu0285,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu0222:registration_num:0,vrdu0222,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0222:signer_name:0,vrdu0222,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu1430:registration_num:0,vrdu1430,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1430:signer_name:0,vrdu1430,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,0,0,0,1,0
+vrdu0892:registration_num:0,vrdu0892,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1530:registration_num:0,vrdu1530,Amendment,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1530:signer_name:0,vrdu1530,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0208:registration_num:0,vrdu0208,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0208:signer_name:0,vrdu0208,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu0879:registration_num:0,vrdu0879,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0879:signer_name:0,vrdu0879,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1612:registration_num:0,vrdu1612,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1612:signer_name:0,vrdu1612,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0343:registration_num:0,vrdu0343,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0343:signer_name:0,vrdu0343,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu0202:registration_num:0,vrdu0202,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1859:registration_num:0,vrdu1859,Amendment,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1859:signer_name:0,vrdu1859,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,0,1,0,0,0,0,0
+vrdu0065:registration_num:0,vrdu0065,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0065:signer_name:0,vrdu0065,Amendment,signer_name,0,text-layer,1,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu0942:registration_num:0,vrdu0942,Short-Form,registration_num,0,text-layer,1,0,0,1,1,1,0,0,1,0,0,1,1
+vrdu0942:signer_name:0,vrdu0942,Short-Form,signer_name,1,image-only,0,0,0,1,1,1,0,1,0,0,0,1,0
+vrdu0924:registration_num:0,vrdu0924,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0924:signer_name:0,vrdu0924,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1395:registration_num:0,vrdu1395,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu0015:registration_num:0,vrdu0015,Amendment,registration_num,0,text-layer,1,0,0,0,0,0,0,0,0,0,,1,1
+vrdu0015:signer_name:0,vrdu0015,Amendment,signer_name,2,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu0192:registration_num:0,vrdu0192,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0192:signer_name:0,vrdu0192,Dissemination Report,signer_name,0,text-layer,1,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu0445:signer_name:0,vrdu0445,Dissemination Report,signer_name,1,image-only,0,0,0,1,1,1,0,1,0,0,0,1,0
+vrdu1665:registration_num:0,vrdu1665,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1665:signer_name:0,vrdu1665,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0402:registration_num:0,vrdu0402,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0402:signer_name:0,vrdu0402,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu0717:registration_num:0,vrdu0717,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1143:registration_num:0,vrdu1143,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1143:signer_name:0,vrdu1143,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1775:registration_num:0,vrdu1775,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1775:signer_name:0,vrdu1775,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,0,0,0,1,0
+vrdu1690:registration_num:0,vrdu1690,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1690:signer_name:0,vrdu1690,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0817:registration_num:0,vrdu0817,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,1,0,0,,1,1
+vrdu1818:registration_num:0,vrdu1818,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1818:signer_name:0,vrdu1818,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0689:registration_num:0,vrdu0689,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0689:signer_name:0,vrdu0689,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1300:registration_num:0,vrdu1300,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1300:signer_name:0,vrdu1300,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,0,0,0,1,0
+vrdu1305:registration_num:0,vrdu1305,Short-Form,registration_num,0,text-layer,0,0,0,1,1,1,1,0,1,0,0,1,0
+vrdu1305:signer_name:0,vrdu1305,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1525:registration_num:0,vrdu1525,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1525:signer_name:0,vrdu1525,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0958:registration_num:0,vrdu0958,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0958:signer_name:0,vrdu0958,Short-Form,signer_name,1,image-only,0,0,0,0,0,1,0,0,0,0,,0,0
+vrdu0825:registration_num:0,vrdu0825,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,1,0,,1,1
+vrdu0849:registration_num:0,vrdu0849,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0121:registration_num:0,vrdu0121,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0121:signer_name:0,vrdu0121,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1138:registration_num:0,vrdu1138,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1138:signer_name:0,vrdu1138,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0207:registration_num:0,vrdu0207,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0207:signer_name:0,vrdu0207,Dissemination Report,signer_name,0,text-layer,1,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu0663:registration_num:0,vrdu0663,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0663:signer_name:0,vrdu0663,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1298:registration_num:0,vrdu1298,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1298:signer_name:0,vrdu1298,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1800:registration_num:0,vrdu1800,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1800:signer_name:0,vrdu1800,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0257:registration_num:0,vrdu0257,Amendment,registration_num,0,text-layer,1,0,0,1,1,1,0,0,0,0,0,1,0
+vrdu0257:signer_name:0,vrdu0257,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu1884:registration_num:0,vrdu1884,Short-Form,registration_num,0,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1465:registration_num:0,vrdu1465,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1465:signer_name:0,vrdu1465,Amendment,signer_name,1,text-layer,0,0,0,1,1,1,1,1,1,0,0,1,0
+vrdu0839:registration_num:0,vrdu0839,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0882:registration_num:0,vrdu0882,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1667:registration_num:0,vrdu1667,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1667:signer_name:0,vrdu1667,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,0,0,0,0,1,0
+vrdu0296:registration_num:0,vrdu0296,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0296:signer_name:0,vrdu0296,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu0625:registration_num:0,vrdu0625,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0220:registration_num:0,vrdu0220,Dissemination Report,registration_num,0,text-layer,1,0,0,1,1,1,0,0,0,0,0,1,1
+vrdu0220:signer_name:0,vrdu0220,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu1006:registration_num:0,vrdu1006,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1006:signer_name:0,vrdu1006,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1583:registration_num:0,vrdu1583,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1583:signer_name:0,vrdu1583,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0611:registration_num:0,vrdu0611,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0611:signer_name:0,vrdu0611,Amendment,signer_name,1,image-only,0,0,0,0,0,1,0,0,1,0,,0,0
+vrdu1600:registration_num:0,vrdu1600,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu0413:registration_num:0,vrdu0413,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0413:signer_name:0,vrdu0413,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu0103:registration_num:0,vrdu0103,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0278:registration_num:0,vrdu0278,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0278:signer_name:0,vrdu0278,Dissemination Report,signer_name,1,image-only,0,0,0,1,1,1,0,1,1,0,0,1,0
+vrdu0610:registration_num:0,vrdu0610,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0610:signer_name:0,vrdu0610,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,0,0
+vrdu1869:registration_num:0,vrdu1869,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1869:signer_name:0,vrdu1869,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0294:registration_num:0,vrdu0294,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0294:signer_name:0,vrdu0294,Dissemination Report,signer_name,0,text-layer,1,0,1,1,1,1,0,0,1,0,0,1,0
+vrdu0590:registration_num:0,vrdu0590,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0590:signer_name:0,vrdu0590,Dissemination Report,signer_name,1,image-only,0,0,0,0,0,1,0,1,1,0,,1,1
+vrdu1544:registration_num:0,vrdu1544,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1240:registration_num:0,vrdu1240,Short-Form,registration_num,0,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1172:registration_num:0,vrdu1172,Short-Form,registration_num,0,image-only,0,0,0,0,0,1,0,0,1,0,,1,1
+vrdu1172:signer_name:0,vrdu1172,Short-Form,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu0051:registration_num:0,vrdu0051,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0051:signer_name:0,vrdu0051,Amendment,signer_name,0,text-layer,1,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu1098:registration_num:0,vrdu1098,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1098:signer_name:0,vrdu1098,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,0,0,0,1,0
+vrdu0271:registration_num:0,vrdu0271,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0271:signer_name:0,vrdu0271,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu0197:registration_num:0,vrdu0197,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0197:signer_name:0,vrdu0197,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu1773:registration_num:0,vrdu1773,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1084:registration_num:0,vrdu1084,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1084:signer_name:0,vrdu1084,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1477:registration_num:0,vrdu1477,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,0,0,0,0,,1,1
+vrdu1477:signer_name:0,vrdu1477,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0316:registration_num:0,vrdu0316,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0316:signer_name:0,vrdu0316,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu1695:registration_num:0,vrdu1695,Short-Form,registration_num,0,text-layer,0,0,0,1,1,1,1,0,1,0,0,1,0
+vrdu1110:registration_num:0,vrdu1110,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1110:signer_name:0,vrdu1110,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,0,0,0,1,0
+vrdu0377:registration_num:0,vrdu0377,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0377:signer_name:0,vrdu0377,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,0,0,0,1,0
+vrdu1444:registration_num:0,vrdu1444,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1444:signer_name:0,vrdu1444,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,0,0,0,0,1,0
+vrdu0009:registration_num:0,vrdu0009,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0009:signer_name:0,vrdu0009,Amendment,signer_name,2,image-only,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1065:registration_num:0,vrdu1065,Short-Form,registration_num,0,text-layer,0,0,0,1,1,1,1,0,1,0,0,1,0
+vrdu1065:signer_name:0,vrdu1065,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1654:registration_num:0,vrdu1654,Short-Form,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1549:registration_num:0,vrdu1549,Short-Form,registration_num,0,text-layer,0,0,0,1,1,1,1,0,0,0,0,1,0
+vrdu1549:signer_name:0,vrdu1549,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0713:registration_num:0,vrdu0713,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0713:signer_name:0,vrdu0713,Amendment,signer_name,1,image-only,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu0677:registration_num:0,vrdu0677,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0677:signer_name:0,vrdu0677,Amendment,signer_name,1,image-only,0,0,0,1,1,1,0,0,0,0,0,0,0
+vrdu1130:registration_num:0,vrdu1130,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1130:signer_name:0,vrdu1130,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0380:registration_num:0,vrdu0380,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0380:signer_name:0,vrdu0380,Dissemination Report,signer_name,0,text-layer,1,0,1,1,1,1,0,0,0,0,0,1,0
+vrdu0830:registration_num:0,vrdu0830,Short-Form,registration_num,0,text-layer,1,0,0,0,0,1,0,1,1,0,,1,1
+vrdu1618:registration_num:0,vrdu1618,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,1,1,0,,1,1
+vrdu1618:signer_name:0,vrdu1618,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1322:registration_num:0,vrdu1322,Short-Form,registration_num,0,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1322:signer_name:0,vrdu1322,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,0,1,0,0,0,0,0
+vrdu1091:registration_num:0,vrdu1091,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1091:signer_name:0,vrdu1091,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1666:registration_num:0,vrdu1666,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1666:signer_name:0,vrdu1666,Amendment,signer_name,1,text-layer,0,0,0,0,0,0,0,0,0,0,,0,0
+vrdu1349:registration_num:0,vrdu1349,Short-Form,registration_num,0,text-layer,0,0,0,1,1,1,1,1,0,0,0,1,0
+vrdu1349:signer_name:0,vrdu1349,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu1620:registration_num:0,vrdu1620,Short-Form,registration_num,0,text-layer,0,0,0,0,0,1,1,0,1,0,,1,1
+vrdu1620:signer_name:0,vrdu1620,Short-Form,signer_name,1,text-layer,0,0,1,1,1,1,1,1,0,0,0,1,0
+vrdu0620:registration_num:0,vrdu0620,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0620:signer_name:0,vrdu0620,Amendment,signer_name,1,image-only,0,0,1,1,1,1,0,0,1,0,0,1,0
+vrdu0369:registration_num:0,vrdu0369,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0369:signer_name:0,vrdu0369,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1294:registration_num:0,vrdu1294,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1294:signer_name:0,vrdu1294,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0461:registration_num:0,vrdu0461,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0461:signer_name:0,vrdu0461,Dissemination Report,signer_name,1,image-only,0,0,1,1,1,1,0,1,1,0,0,1,0
+vrdu1469:registration_num:0,vrdu1469,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1469:signer_name:0,vrdu1469,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0630:registration_num:0,vrdu0630,Amendment,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0630:signer_name:0,vrdu0630,Amendment,signer_name,1,image-only,0,0,0,1,1,1,0,0,0,0,0,0,0
+vrdu1503:registration_num:0,vrdu1503,Amendment,registration_num,0,text-layer,0,0,0,0,0,1,1,0,0,0,,1,1
+vrdu1503:signer_name:0,vrdu1503,Amendment,signer_name,1,text-layer,0,0,1,1,1,1,1,1,1,0,0,1,0
+vrdu0383:registration_num:0,vrdu0383,Dissemination Report,registration_num,0,text-layer,1,0,0,0,0,1,0,0,0,0,,1,1
+vrdu0383:signer_name:0,vrdu0383,Dissemination Report,signer_name,0,text-layer,1,0,1,1,1,1,0,0,0,0,0,1,0

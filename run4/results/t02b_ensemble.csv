@@ -1,0 +1,7 @@
+measure,value
+ensemble_recall,0.9793
+ensemble_precision,0.7402
+ens_spans,13963
+distractors,435
+distractors_masked,3
+distractor_masking_rate,0.0069

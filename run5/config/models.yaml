@@ -1,0 +1,12 @@
+# Exact model ids only. Sampling parameters (temperature, top_p) are not allowed: vendor default.
+# accessed: the date the id and its price were checked (https://platform.claude.com/docs/en/about-claude/pricing).
+models:
+  - id: claude-haiku-5-5
+    provider: anthropic
+    max_output_tokens: 2500      # prose and answer cells; hidden reasoning counts as output (amendment A2)
+    context_tokens: 200000
+    concurrency: 6
+    tpm_budget: 280000
+    rpm_budget: 700
+    batch: false
+    accessed: "2026-11-17"

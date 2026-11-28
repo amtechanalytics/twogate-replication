@@ -1,0 +1,13 @@
+stratum,estimator,spearman_variants,n_variants,degraded_variants,alarm_rate_degraded,false_alarm_rate_full
+pooled,E1,0.974,14,7,0.95,0.0
+pooled,E2,0.974,14,7,0.921,0.05
+pooled,E4,0.903,14,7,0.829,0.05
+pooled,naive,0.974,14,7,0.95,0.0
+text|contact,E1,0.987,14,6,0.875,0.0
+text|contact,E2,0.987,14,6,0.875,0.0
+text|contact,E4,0.793,14,6,0.725,0.0
+text|contact,naive,0.987,14,6,0.875,0.0
+scan|contact,E1,0.873,14,5,0.96,0.2
+scan|contact,E2,0.873,14,5,0.941,0.2
+scan|contact,E4,0.921,14,5,0.94,0.2
+scan|contact,naive,0.873,14,5,0.95,0.2

@@ -1,0 +1,26 @@
+# Drives subsampling (pilot/canary) and the pre-run cost projection.
+pilot_per_cell: 2          # cells per (model, arm, doctype, qset) combination in the pilot
+canary_per_cell: 6         # cells per combination in the canary
+coverage_dims: [doctype, qset]
+batch_poll_seconds: 30
+stages:
+  s02_prose:
+    models: [claude-haiku-5-5]
+    groups_per_model: 1       # arm 'prose'
+    cells_per_model: 5898     # 1,966 blocks x 3 attempts
+    avg_prefix_tokens: 230
+    avg_item_tokens: 95
+    avg_out_tokens: 850       # pilot run 1: 674-900+ output tokens for ~130 visible words
+    max_prompt_tokens: 600
+    batch: false
+    cache: false
+  s07_answers:
+    models: [claude-haiku-5-5]
+    groups_per_model: 5       # configurations C0, C1, C2, CB, CP3 (amendment A4)
+    cells_per_model: 5750     # 1,150 questions x 5
+    avg_prefix_tokens: 50
+    avg_item_tokens: 2900
+    avg_out_tokens: 1000      # estimate; reasoning tokens included (amendment A2)
+    max_prompt_tokens: 15000
+    batch: false
+    cache: false

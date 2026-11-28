@@ -1,0 +1,15 @@
+{
+  "by_kind": {
+    "experiment": 5.1620994
+  },
+  "by_model": {
+    "claude-haiku-5-5": 5.1620994
+  },
+  "by_provider": {
+    "anthropic": 5.1620994
+  },
+  "calls": 10658,
+  "mode": "full",
+  "total": 5.1620994,
+  "updated": "2026-11-24T00:01:39Z"
+}
